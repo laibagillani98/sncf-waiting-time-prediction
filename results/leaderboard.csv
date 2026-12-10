@@ -1,0 +1,7 @@
+step,model,public_mae,rank
+Starting point,Median-class random forest per station + stop,0.6686,213
+Starting point,Gradient boosting (MAE) on the plain row,0.6705,226
+Idea 2,+ same train's earlier stops,0.6641,183
+Idea 3,+ same train's later stops and station-day mean,0.6355,12
+Idea 4,+ full day context (96 features) and tuning,0.6235,4
+Idea 4,+ average of 3 seeds,0.6229,4

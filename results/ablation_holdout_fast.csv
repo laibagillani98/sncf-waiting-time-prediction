@@ -1,0 +1,6 @@
+model,mae_all,mae_testlike,features,gain
+"boosting on the plain row (6 lags + station, stop, usual values)",0.637,0.6874,10,
+"+ same train, 6 and 12 stops earlier",0.6336,0.6812,22,0.0062
+"+ same train, 6 and 12 stops later",0.6101,0.6502,34,0.031
++ same station and network on that day,0.6071,0.6448,37,0.0054
+"+ far rows, share and chain features (96 features)",0.6023,0.6367,96,0.0081

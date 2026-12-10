@@ -1,0 +1,4 @@
+model,mae_all,mae_testlike,gain
+always 0,0.8664,0.9291,
+median table (station + stop),0.6663,0.7134,0.2157
+median-class random forest,0.6343,0.6719,0.0415

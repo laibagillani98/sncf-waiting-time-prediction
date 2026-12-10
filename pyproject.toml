@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sncf-wait"
+version = "1.0.0"
+description = "Forecasting platform waiting-time deviations on the SNCF-Transilien network (ENS Challenge Data 166)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "pandas>=2.1", "scikit-learn>=1.4", "lightgbm>=4.3"]
+
+[project.optional-dependencies]
+dev = ["pytest", "matplotlib", "jupyter"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

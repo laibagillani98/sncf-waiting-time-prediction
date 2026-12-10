@@ -1,5 +1,14 @@
-
-# SNCF competition datasets
-
-
-
+.DS_Store
+.venv/
+.venv-old/
+.idea/
+.Rproj.user/
+.RData
+.Rhistory
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+old-repo/
+/sncf-waiting-time-prediction/
+.gitigno Yes
+.gitignorees
